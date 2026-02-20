@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #0b132b;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    background: #1c2541;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+}
+
+input, button {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
