@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Todo List</h1>
+
+    <form id="todoForm">
+        <input type="text" id="todoInput" placeholder="Enter todo">
+        <input type="date" id="dateInput">
+        <button type="submit">Add</button>
+    </form>
+
+    <div class="filter">
+        <button onclick="filterTodos('all')">All</button>
+        <button onclick="filterTodos('active')">Active</button>
+        <button onclick="filterTodos('done')">Done</button>
+        <button onclick="deleteAll()">Delete All</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Todo</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="todoList"></tbody>
+    </table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
